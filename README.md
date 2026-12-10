@@ -1,8 +1,3 @@
-# iot-healthcare-monitoring-system
-IoT-based healthcare monitoring prototype using Arduino Mega 2560 and ESP32 with sensor interfacing, dual LCD displays, pulse-rate estimation and optional wireless telemetry.
-
-
-
 # IoT-Based Healthcare Monitoring System
 
 An Arduino Mega 2560 and ESP32-based healthcare monitoring prototype integrating temperature sensing, pulse-rate estimation, dual LCD displays, audible alerts, ECG fault simulation, and wireless telemetry.

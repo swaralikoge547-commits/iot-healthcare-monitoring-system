@@ -112,13 +112,8 @@ iot-healthcare-monitoring-system/
 │   ├── Project_Overview.md
 │   ├── System_Architecture.md
 │   ├── Pin_Connections.md
-│   └── Setup_Guide.pdf
 ├── Presentation/
 │   └── IoT_Healthcare_Presentation.pptx
-├── Images/
-│   ├── system_architecture.png
-│   ├── circuit_diagram.png
-│   └── project_setup.jpg
 ├── README.md
 └── .gitignore
 ```
@@ -137,7 +132,6 @@ iot-healthcare-monitoring-system/
 10. Test local sensing and displays first, then test UART communication.
 11. Configure Wi-Fi and cloud settings only after the offline serial test works.
 
-See the detailed instructions in the [Setup Guide](Documentation/Setup_Guide.pdf).
 
 ## Current Implementation Notes
 
@@ -161,8 +155,3 @@ See the detailed instructions in the [Setup Guide](Documentation/Setup_Guide.pdf
 
 This project is developed as an educational engineering project.
 
-Add the names and GitHub profiles of all actual contributors here.
-
-## License
-
-No license has been selected yet. Until a license is added, the repository remains subject to the default copyright rules. Add a license only after the project contributors agree on its terms.

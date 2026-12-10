@@ -1,0 +1,41 @@
+# Arduino IDE
+*.hex
+*.elf
+*.eep
+*.map
+*.tmp
+*.bak
+
+# Build outputs
+build/
+out/
+dist/
+
+# IDE settings
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.temp
+*.swp
+*.swo
+*~
+
+# Local credentials and secrets
+.env
+.env.*
+secrets.h
+credentials.h
+
+# Local backups
+*.backup
+*.old

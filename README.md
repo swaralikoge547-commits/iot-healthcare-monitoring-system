@@ -5,7 +5,6 @@ An Arduino Mega 2560 and ESP32-based healthcare monitoring prototype integrating
 ## Overview
 
 The IoT-Based Healthcare Monitoring System is an embedded systems project designed to demonstrate the collection, processing, local display, and communication of selected health-related signals.
-
 The system uses an **Arduino Mega 2560** as its primary sensing and control unit and an **ESP32** as a secondary communication unit. Sensor readings are processed by the Mega and displayed through two LCDs. The ESP32 receives telemetry packets over UART and can optionally forward the data to a cloud service.
 
 > **Disclaimer:** This project is an educational prototype. It is not a certified medical device and must not be used for diagnosis, treatment, or medical decision-making. The ECG waveform in the supplied configuration is software-generated, not measured from a person.
@@ -47,11 +46,9 @@ The project is divided into two functional nodes:
 - Returns an acknowledgement to the Mega.
 
 ### Data Flow
-
 Sensors → Arduino Mega → LCD Displays / Buzzer → UART → ESP32 → Optional Wi-Fi / Cloud Endpoint
 
 ## Hardware Components
-
 | Component | Purpose |
 |---|---|
 | Arduino Mega 2560 | Main sensing and control unit |
